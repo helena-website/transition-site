@@ -31,7 +31,6 @@ ES = {
     "privacy": "Política de privacidad (en inglés)",
 
     # ---------- Get Involved cards (Home and Get Involved pages) ----------
-    # needs native-speaker review (boards and commissions wording)
     "serve_title": "Servir en una junta o comisión",
     "serve_card": "¿Le interesa servir en una junta o comisión estatal? Envíe su interés.",
     "idea_title": "Comparta su idea",
@@ -40,7 +39,6 @@ ES = {
     # ---------- Home ----------
     "home_desc": "Bienvenida del equipo de transición de Helena Foulkes.",
     "home_h1": "Manos a la obra.",
-    # needs native-speaker review (boards and commissions wording)
     "home_lead": "El equipo de transición de Helena está preparando al estado para que funcione para todos los habitantes de Rhode Island. Ofrézcase para servir en una junta o comisión, o comparta una idea.",
     "home_hero_alt": "Gobernadora electa Helena Foulkes",
     "home_ways": "Dos maneras de participar",
@@ -80,7 +78,6 @@ ES = {
 
     # ---------- Get Involved ----------
     "gi_title": "Participe",
-    # needs native-speaker review (boards and commissions wording)
     "gi_desc": "Díganos que quiere servir en una junta o comisión, o comparta una idea.",
     "gi_eyebrow": "Participe",
     "gi_h1": "Ayude a construir una administración que funcione",
@@ -107,12 +104,12 @@ ES = {
     "idea_desc": "Comparta una idea para los primeros 100 días.",
     "idea_lead": "¿Qué podría arreglar el estado rápidamente? Cuéntenos el problema y su idea para ayudar a que Rhode Island funcione mejor para todos.",
     "idea_label": "Comparta su idea",
-    # needs native-speaker review (boards and commissions wording)
     "serve_page_title": "Servir en una junta o comisión",
     "serve_desc": "Exprese su interés en servir en una junta o comisión de Rhode Island.",
     "serve_lead": "Las juntas y comisiones ayudan a guiar el trabajo del gobierno estatal, desde asesorar a las agencias hasta supervisar programas. Si desea servir en una, cuéntenos sobre usted a continuación.",
     "serve_label": "Interés en una junta o comisión",
-    "serve_note": "<strong>¿Busca empleo en la nueva administración?</strong> Ya no recibimos currículums para empleos aquí. Los empleos estatales, incluidos los de la Oficina de la Gobernadora y las agencias estatales, se publicarán en la bolsa de trabajo del Estado de Rhode Island.",
+    "serve_note": "<strong>¿Busca empleo en la nueva administración?</strong> Ya no recibimos currículums para empleos aquí. Los empleos estatales se publicarán en la bolsa de trabajo del Estado de Rhode Island. Le recomendamos estar al tanto de las vacantes en su área de interés y presentar su solicitud directamente cuando se abra un puesto.",
+    "serve_resume_note": "<strong>¿Ya nos envió su currículum?</strong> Gracias. Lo compartiremos con la dirección de las agencias de su interés, para que se considere a medida que se abran puestos.",
     "serve_jobs_btn": "Ver empleos estatales",
     "invite_page_title": "Invite a la gobernadora electa",
     "invite_desc": "Solicite la presencia de la gobernadora electa en su evento.",

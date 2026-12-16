@@ -120,7 +120,8 @@ EN = {
     "serve_desc": "Express interest in serving on a Rhode Island board or commission.",
     "serve_lead": "Boards and commissions help guide the work of state government, from advising agencies to overseeing programs. If you'd like to serve on one, tell us about yourself below.",
     "serve_label": "Board or commission interest",
-    "serve_note": "<strong>Looking for a job with the new administration?</strong> We're no longer collecting resumes for jobs here. State jobs, including in the Governor's Office and state agencies, will be posted on the State of Rhode Island job board.",
+    "serve_note": "<strong>Looking for a job with the new administration?</strong> We're no longer collecting resumes for jobs here. State jobs will be posted on the State of Rhode Island job board. We encourage you to watch for postings in your area of interest and apply directly when a position opens.",
+    "serve_resume_note": "<strong>Already sent us your resume?</strong> Thank you. We will share it with the leadership of the agencies you're interested in, for consideration as positions open.",
     "serve_jobs_btn": "See state jobs",
     "invite_page_title": "Invite the Governor-elect",
     "invite_desc": "Request the Governor-elect for your event.",
@@ -995,8 +996,8 @@ def invite_page(t, lang):
                      f"<p>{t['form_next']}</p>", t["invite_label"], crumb=False)
 
 
-# The State of Rhode Island job board. The Serve page sends job seekers here.
-STATE_JOBS_URL = "https://apply.ri.gov/"
+# The State of Rhode Island page on how to apply for state jobs. The Serve page sends job seekers here.
+STATE_JOBS_URL = "https://hr.ri.gov/jobapplicant/apply/"
 
 
 def serve_page(t, lang):
@@ -1006,6 +1007,7 @@ def serve_page(t, lang):
       <div class="jobs-note">
         <p>{t["serve_note"]}</p>
         <a class="btn btn-blue" href="{STATE_JOBS_URL}" target="_blank" rel="noopener">{t["serve_jobs_btn"]}</a>
+        <p class="jobs-more">{t["serve_resume_note"]}</p>
       </div>
     </div>""")
 
