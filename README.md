@@ -9,7 +9,7 @@ Owned by the `helena-website` GitHub organization. Live at www.helenatransition.
 
 | Page | Fillout form | Notion database | Where it's linked |
 |---|---|---|---|
-| `get-involved/serve/` | Serve in the Administration | People (Track: Administration) | Home, Get Involved, footer |
+| `get-involved/serve/` | Serve on a Board | People (Track: Administration) | Home, Get Involved, footer |
 | `get-involved/share-an-idea/` | Share Your Idea | Ideas | Home, Get Involved, footer |
 | `invitehelena/` | Invite the Governor-elect | Event Requests | Footer Contact section only |
 

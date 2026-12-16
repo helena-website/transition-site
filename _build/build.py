@@ -51,14 +51,14 @@ EN = {
     "built_by": "Built by RI volunteers",
     "privacy": "Privacy Policy",
 
-    "serve_title": "Serve in the administration",
-    "serve_card": "Interested in a role in a state agency or the Governor's Office, or want to volunteer? Submit your interest.",
+    "serve_title": "Serve on a board",
+    "serve_card": "Interested in serving on a state board or commission? Submit your interest.",
     "idea_title": "Share your idea",
     "idea_card": "What could the state fix quickly? Tell us the problem and your idea to help Rhode Island work better for everyone.",
 
     "home_desc": "Welcome from the Helena Foulkes transition team.",
     "home_h1": "Let's get to work.",
-    "home_lead": "Helena's transition team is getting the state ready to work for all Rhode Islanders. Raise your hand to serve or share an idea.",
+    "home_lead": "Helena's transition team is getting the state ready to work for all Rhode Islanders. Raise your hand to serve on a board or commission, or share an idea.",
     "home_hero_alt": "Governor-elect Helena Foulkes",
     "home_ways": "Two ways to get involved",
 
@@ -93,10 +93,10 @@ EN = {
     "committee_members_h3": "Committee Members",
 
     "gi_title": "Get Involved",
-    "gi_desc": "Tell us you want to serve or share an idea.",
+    "gi_desc": "Tell us you want to serve on a board or commission, or share an idea.",
     "gi_eyebrow": "Get Involved",
     "gi_h1": "Help build an administration that works",
-    "gi_lead": "Tell us you want to serve or share an idea.",
+    "gi_lead": "Tell us you want to serve on a board or commission, or share an idea.",
     "gi_about_eyebrow": "About the transition",
     "gi_about_h2": "What guides our work",
     "gi_values": [
@@ -116,11 +116,12 @@ EN = {
     "idea_desc": "Share an idea for the first 100 days.",
     "idea_lead": "What could the state fix quickly? Tell us the problem and your idea to help Rhode Island work better for everyone.",
     "idea_label": "Share your idea",
-    "serve_page_title": "Serve in the Administration",
-    "serve_desc": "Express interest in serving in the administration.",
-    "serve_lead": "Interested in a role in a state agency or the Governor's Office, or want to volunteer? Tell us where you'd fit.",
-    "serve_label": "Administration interest",
-    "serve_note": '<strong>This is not a job application.</strong> Submitting this form does not replace a formal application for employment with the State of Rhode Island (<a href="https://www.ri.gov/employment/" target="_blank" rel="noopener">www.ri.gov/employment/</a>). It only signals your interest in being considered for a future role.',
+    "serve_page_title": "Serve on a Board",
+    "serve_desc": "Express interest in serving on a Rhode Island board or commission.",
+    "serve_lead": "Boards and commissions help guide the work of state government, from advising agencies to overseeing programs. If you'd like to serve on one, tell us about yourself below.",
+    "serve_label": "Board or commission interest",
+    "serve_note": "<strong>Looking for a job with the new administration?</strong> We're no longer collecting resumes for jobs here. State jobs, including in the Governor's Office and state agencies, will be posted on the State of Rhode Island job board.",
+    "serve_jobs_btn": "See state jobs",
     "invite_page_title": "Invite the Governor-elect",
     "invite_desc": "Request the Governor-elect for your event.",
     "invite_lead": "Request the Governor-elect or a member of the transition team for your event.",
@@ -960,7 +961,7 @@ def get_involved_page(t):
 """
 
 
-def form_page(t, lang, key, eyebrow, title, lead, side_html, label, crumb=True):
+def form_page(t, lang, key, eyebrow, title, lead, side_html, label, crumb=True, top_html=""):
     trail = f'<a href="{{home}}get-involved/" style="color:inherit">{t["form_crumb"]}</a> / {eyebrow}' if crumb else eyebrow
     return f"""  <section class="hero slim">
     <div class="wrap">
@@ -970,7 +971,7 @@ def form_page(t, lang, key, eyebrow, title, lead, side_html, label, crumb=True):
     </div>
   </section>
 
-  <section class="band lav">
+  <section class="band lav">{top_html}
     <div class="wrap form-layout">
       <div class="form-side">
         <h2 style="font-size:clamp(28px,3.6vw,38px);color:var(--blue);margin-bottom:14px">{t["form_next_h2"]}</h2>
@@ -994,10 +995,19 @@ def invite_page(t, lang):
                      f"<p>{t['form_next']}</p>", t["invite_label"], crumb=False)
 
 
+# The State of Rhode Island job board. The Serve page sends job seekers here.
+STATE_JOBS_URL = "https://apply.ri.gov/"
+
+
 def serve_page(t, lang):
     return form_page(t, lang, "serve", t["serve_title"], t["serve_title"], t["serve_lead"],
-                     f"""<p>{t['form_next']}</p>
-        <p class="note" style="margin-top:20px">{t['serve_note']}</p>""", t["serve_label"])
+                     f"<p>{t['form_next']}</p>", t["serve_label"], top_html=f"""
+    <div class="wrap jobs-wrap">
+      <div class="jobs-note">
+        <p>{t["serve_note"]}</p>
+        <a class="btn btn-blue" href="{STATE_JOBS_URL}" target="_blank" rel="noopener">{t["serve_jobs_btn"]}</a>
+      </div>
+    </div>""")
 
 
 def plans_page(t, lang):

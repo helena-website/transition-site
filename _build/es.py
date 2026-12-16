@@ -31,16 +31,17 @@ ES = {
     "privacy": "Política de privacidad (en inglés)",
 
     # ---------- Get Involved cards (Home and Get Involved pages) ----------
-    "serve_title": "Servir en la administración",
-    # needs native-speaker review (volunteer wording added)
-    "serve_card": "¿Le interesa un puesto en una agencia estatal o en la Oficina de la Gobernadora, o desea hacer trabajo voluntario? Envíe su interés.",
+    # needs native-speaker review (boards and commissions wording)
+    "serve_title": "Servir en una junta o comisión",
+    "serve_card": "¿Le interesa servir en una junta o comisión estatal? Envíe su interés.",
     "idea_title": "Comparta su idea",
     "idea_card": "¿Qué podría arreglar el estado rápidamente? Cuéntenos el problema y su idea para ayudar a que Rhode Island funcione mejor para todos.",
 
     # ---------- Home ----------
     "home_desc": "Bienvenida del equipo de transición de Helena Foulkes.",
     "home_h1": "Manos a la obra.",
-    "home_lead": "El equipo de transición de Helena está preparando al estado para que funcione para todos los habitantes de Rhode Island. Ofrézcase para servir o comparta una idea.",
+    # needs native-speaker review (boards and commissions wording)
+    "home_lead": "El equipo de transición de Helena está preparando al estado para que funcione para todos los habitantes de Rhode Island. Ofrézcase para servir en una junta o comisión, o comparta una idea.",
     "home_hero_alt": "Gobernadora electa Helena Foulkes",
     "home_ways": "Dos maneras de participar",
 
@@ -79,10 +80,11 @@ ES = {
 
     # ---------- Get Involved ----------
     "gi_title": "Participe",
-    "gi_desc": "Díganos que quiere servir o comparta una idea.",
+    # needs native-speaker review (boards and commissions wording)
+    "gi_desc": "Díganos que quiere servir en una junta o comisión, o comparta una idea.",
     "gi_eyebrow": "Participe",
     "gi_h1": "Ayude a construir una administración que funcione",
-    "gi_lead": "Díganos que quiere servir o comparta una idea.",
+    "gi_lead": "Díganos que quiere servir en una junta o comisión, o comparta una idea.",
     "gi_about_eyebrow": "Sobre la transición",
     "gi_about_h2": "Lo que guía nuestro trabajo",
     "gi_values": [
@@ -105,12 +107,13 @@ ES = {
     "idea_desc": "Comparta una idea para los primeros 100 días.",
     "idea_lead": "¿Qué podría arreglar el estado rápidamente? Cuéntenos el problema y su idea para ayudar a que Rhode Island funcione mejor para todos.",
     "idea_label": "Comparta su idea",
-    "serve_page_title": "Servir en la administración",
-    "serve_desc": "Exprese su interés en servir en la administración.",
-    # needs native-speaker review (volunteer wording added)
-    "serve_lead": "¿Le interesa un puesto en una agencia estatal o en la Oficina de la Gobernadora, o desea hacer trabajo voluntario? Díganos dónde encajaría.",
-    "serve_label": "Interés en la administración",
-    "serve_note": '<strong>Esto no es una solicitud de empleo.</strong> Enviar este formulario no reemplaza una solicitud formal de empleo con el Estado de Rhode Island (<a href="https://www.ri.gov/employment/" target="_blank" rel="noopener">www.ri.gov/employment/</a>). Solo indica su interés en ser considerado para un puesto en el futuro.',
+    # needs native-speaker review (boards and commissions wording)
+    "serve_page_title": "Servir en una junta o comisión",
+    "serve_desc": "Exprese su interés en servir en una junta o comisión de Rhode Island.",
+    "serve_lead": "Las juntas y comisiones ayudan a guiar el trabajo del gobierno estatal, desde asesorar a las agencias hasta supervisar programas. Si desea servir en una, cuéntenos sobre usted a continuación.",
+    "serve_label": "Interés en una junta o comisión",
+    "serve_note": "<strong>¿Busca empleo en la nueva administración?</strong> Ya no recibimos currículums para empleos aquí. Los empleos estatales, incluidos los de la Oficina de la Gobernadora y las agencias estatales, se publicarán en la bolsa de trabajo del Estado de Rhode Island.",
+    "serve_jobs_btn": "Ver empleos estatales",
     "invite_page_title": "Invite a la gobernadora electa",
     "invite_desc": "Solicite la presencia de la gobernadora electa en su evento.",
     "invite_lead": "Solicite la presencia de la gobernadora electa o de un miembro del equipo de transición en su evento.",
