@@ -96,7 +96,7 @@
      Until an ID is set, the Spanish page shows the English form with a short note in Spanish. */
   var SPANISH = {
     idea: "pciMkXz2gZus",   // Comparta su idea
-    serve: "9gZ1dHWWVkus",  // Servir en la administración
+    serve: "9gZ1dHWWVkus",  // Servir en una junta o comisión
     event: "kr8UyC7Ed6us"   // Invite a la gobernadora electa
   };
   var ES_PENDING = "El formulario en español estará disponible pronto. Mientras tanto, puede usar el formulario en inglés.";

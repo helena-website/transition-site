@@ -187,6 +187,11 @@ img.portrait{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:co
 
 .note{background:var(--mint);padding:18px 22px;font-weight:500;max-width:46rem}
 .note.warn{background:var(--warn-bg);color:var(--warn-fg)}
+.jobs-note{display:grid;grid-template-columns:minmax(0,46rem) auto;align-items:center;justify-content:space-between;gap:20px 40px;background:var(--mint);padding:24px 28px}
+.band .wrap.jobs-wrap{padding-bottom:0}
+.jobs-note p{margin:0;max-width:46rem;font-weight:500}
+.jobs-note .jobs-more{border-top:1px solid var(--green);padding-top:20px}
+@media (max-width:720px){.jobs-note{grid-template-columns:1fr;justify-items:start;padding:20px 22px}}
 
 /* forms */
 .form-layout{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:start}
