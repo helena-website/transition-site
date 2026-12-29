@@ -256,3 +256,13 @@ footer p{margin:0 0 8px}
 .sub-h .h2-note{font-size:.62em}
 .event-facts{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px}
 @media (max-width:860px){.donate{grid-template-columns:1fr;gap:24px;padding:24px}}
+
+/* Inauguration: event list */
+.events{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.events li{background:var(--white);border:1px solid var(--lav);border-left:6px solid var(--green);padding:24px 26px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 32px;align-items:start}
+.events p{margin:0;color:var(--muted)}
+.events .day{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1.05;color:var(--blue)}
+.events .day span{display:block;font-family:var(--body);font-size:12px;letter-spacing:.14em;color:var(--green);line-height:1.6;margin-bottom:2px}
+.events h3{font-size:26px;color:var(--navy);margin-bottom:8px}
+.events .what{color:var(--navy);font-weight:700}
+@media (max-width:720px){.events li{grid-template-columns:1fr;gap:12px;padding:20px}}

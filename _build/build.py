@@ -168,8 +168,15 @@ EN = {
     "inaug_date": "January 5, 2027",
     "inaug_host_h2": "Host Committee",
     "inaug_host_note": "(and growing!)",
-    "inaug_soon_h2": "More details coming soon",
-    "inaug_soon_text": "Event details and ways to take part in the inauguration will be posted here.",
+    "inaug_details_h2": "Inaugural Details",
+    # Inauguration week events, from the Dec 18, 2026 press release: (weekday, date, title, details, place, note). Empty note = none.
+    "inaug_events": [
+        ("Tuesday", "January 5", "Inauguration Day", "Inaugural Ceremony, 12:00 p.m.", "South Steps, Rhode Island State House, 82 Smith Street, Providence", ""),
+        ("Thursday", "January 7", "Torches of Hope Celebration", "A Celebratory Procession from the State House to Waterplace Basin, 4:30 p.m.", "Waterplace Park Basin, Providence", "Reception to follow at Track 15, 1 Union Station, Providence."),
+        ("Friday", "January 8", "Inaugural Celebration", "7:00 p.m.", "Cranston Street Armory, 310 Cranston Street, Providence", ""),
+        ("Saturday", "January 9", "Children’s Inaugural Ball", "9:30 a.m. to 4:30 p.m.", "Providence Children’s Museum, 100 South Street, Providence", ""),
+        ("Sunday", "January 10", "Hope Takes Flight: Arts Explorer Day", "Day of celebrations and activation for children and families", "The United Theatre, 5 Canal Street, Westerly", ""),
+    ],
     "ph_photo": "Photo",
     "ph_name": "Name",
     "ph_org": "Organization",
@@ -652,8 +659,8 @@ INAUG_ATTEND_URL = ""
 INAUG_DATE = "January 5, 2027"
 INAUG_TIME = ""
 INAUG_PLACE = ""
-# Sections. "More details coming soon" always shows, at the bottom of the page.
-# 11/11: scope cut to leadership + coming soon (no payments on the site, per Bill). Donate/Attend/Thank you
+# Sections. "Inaugural Details" (the week's events, "inaug_events" in EN and ES) always shows, above the leadership team.
+# 11/11: scope cut to leadership (no payments on the site, per Bill). Donate/Attend/Thank you
 # stay in the code, switched off; set to True to bring one back.
 INAUG_SHOW_DONATE = False
 INAUG_SHOW_ATTEND = False
@@ -849,6 +856,27 @@ def inauguration_page(t):
     give_close = """    </div>
   </section>
 """
+    events = "\n".join(f"""        <li>
+          <p class="day"><span>{day}</span>{date}</p>
+          <div>
+            <h3>{title}</h3>
+            <p class="what">{what}</p>
+            <p>{place}</p>{f"""
+            <p>{note}</p>""" if note else ""}
+          </div>
+        </li>""" for day, date, title, what, place, note in t["inaug_events"])
+    details = f"""
+  <section class="band soft" id="details">
+    <div class="wrap">
+      <div class="sec-head wide">
+        <h2>{t["inaug_details_h2"]}</h2>
+      </div>
+      <ul class="events">
+{events}
+      </ul>
+    </div>
+  </section>
+"""
     leaders = f"""
   <section class="band">
     <div class="wrap">
@@ -880,18 +908,6 @@ def inauguration_page(t):
     </div>
   </section>
 """
-    # Alternate band colors below the leadership section (white).
-    soon_bg = "band" if (INAUG_SHOW_HOST != INAUG_SHOW_THANKS) else "band soft"
-    soon = f"""
-  <section class="{soon_bg}">
-    <div class="wrap">
-      <div class="sec-head wide">
-        <h2>{t["inaug_soon_h2"]}</h2>
-        <p>{t["inaug_soon_text"]}</p>
-      </div>
-    </div>
-  </section>
-"""
     thanks = f"""
   <section class="band soft">
     <div class="wrap">
@@ -916,12 +932,12 @@ def inauguration_page(t):
         if INAUG_SHOW_ATTEND:
             give += attend
         parts.append(give + give_close)
+    parts.append(details)
     parts.append(leaders)
     if INAUG_SHOW_HOST:
         parts.append(host)
     if INAUG_SHOW_THANKS:
         parts.append(thanks)
-    parts.append(soon)
     return "".join(parts)
 
 
